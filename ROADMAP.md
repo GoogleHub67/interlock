@@ -5,7 +5,9 @@ Interlock starts at version **1.0.0** as a project scaffold. The version number 
 ## Phase 0 — Foundation
 - [x] Establish the Android/Kotlin project identity.
 - [x] Add the project overview and MIT license.
-- [ ] Add Gradle build configuration and verify a clean build.
+- [x] Add Gradle Kotlin DSL build configuration and dependency catalog.
+- [x] Add the initial Jetpack Compose dashboard.
+- [ ] Generate the complete Gradle wrapper and verify a clean build.
 - [ ] Add automated unit and UI tests.
 
 ## Phase 1 — App recognition and permissions
